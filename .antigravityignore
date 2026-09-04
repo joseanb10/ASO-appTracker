@@ -1,0 +1,11 @@
+.turbo/
+dist/
+.next/
+build/
+out/
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.log
+.DS_Store
